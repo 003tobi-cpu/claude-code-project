@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "python3 cards.py && node render.js"
+  },
+  "dependencies": {
+    "@fontsource/rubik": "5.3.1"
+  }
+}

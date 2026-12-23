@@ -1,0 +1,4 @@
+node_modules/
+package-lock.json
+vayechi/src/cards.html
+.env*
